@@ -1,0 +1,1 @@
+Pacote de atualizacao do app. O arquivo e criptografado e assinado: so o app consegue abrir.
